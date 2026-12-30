@@ -8,7 +8,7 @@
 
 | Tool | What it does | Cost |
 |------|--------------|------|
-| `search` | Search the web and get ranked results with page content, not just snippets. Filters for sites, news and freshness, and an optional short answer. | 1-2 credits (+2 for an answer) |
+| `search` | Search the web and get ranked results with the matching passages, or with the page text. Filters for sites, news and freshness, and an optional short answer. | 1-2 credits (+2 for an answer) |
 | `fetch` | Read up to 10 URLs as clean markdown, including PDF, Word, Excel, PowerPoint and EPUB files. | 1 credit per URL |
 | `extract` | Ask a question about one page and get only the answer. | 10 credits |
 | `research` | Break a question into several searches, read the sources and write a report with citations. | 50 credits |
@@ -43,7 +43,7 @@ Pay as you go, from $10. GitHub accounts a year or older get free monthly credit
 
 ## What data the plugin sends
 
-The plugin contains no code. It only declares the remote MCP server `https://sofya.co/mcp`. When Claude calls a tool, the tool's arguments (search queries, URLs, extraction prompts, research questions) go to Sofya over HTTPS, together with the OAuth token from your sign-in. Sofya processes them to answer the request and doesn't keep queries or results afterwards, except in server logs kept up to 30 days. Sofya doesn't train AI models on your queries or results. Details: [privacy policy](https://sofya.co/privacy).
+The plugin contains no code. It only declares the remote MCP server `https://sofya.co/mcp`. When Claude calls a tool, the tool's arguments (search queries, URLs, extraction prompts, research questions) go to Sofya over HTTPS, together with the OAuth token from your sign-in. Sofya processes them to answer the request and doesn't keep queries, prompts or results afterwards, not in logs either. Server logs hold the IP address, client type, time, endpoint, status and duration of each request, plus the site's name if a page fails to load, and are kept up to 30 days. Sofya doesn't train AI models on your queries or results. Details: [privacy policy](https://sofya.co/privacy).
 
 ## Support
 
